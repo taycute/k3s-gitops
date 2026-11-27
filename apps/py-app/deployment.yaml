@@ -19,7 +19,7 @@ spec:
         fsGroup: 1000
       containers:
         - name: py-app
-          image: ghcr.io/taycute/py-app:latest
+          image: ghcr.io/taycute/py-app-v2:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 5000
