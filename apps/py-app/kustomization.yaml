@@ -5,3 +5,7 @@ resources:
   - deployment.yaml
   - service.yaml
   - ingress.yaml
+images:
+  - name: ghcr.io/taycute/py-app-v2
+    newTag: latest
+    digest: sha256:e5f88ae8cb2c33b1fec1a9231371503c11bf2d9a6664b272cb292b35c98af9de
