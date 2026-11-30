@@ -8,4 +8,4 @@ resources:
 images:
   - name: ghcr.io/taycute/py-app-v2
     newTag: latest
-    digest: sha256:e5f88ae8cb2c33b1fec1a9231371503c11bf2d9a6664b272cb292b35c98af9de
+    digest: sha256:c0a7efe436464eb0c838ecd9af46ffd23e70e9e5a3f26e22ddefdfb5f311ceae
